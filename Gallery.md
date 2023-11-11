@@ -20,6 +20,10 @@
 
 ![b19c89b5f9816c7b34e73c4053f9e3ed](https://github.com/ksqsf/rime-moran/assets/23358293/ebbb67b5-5b99-479c-9d32-236901275eab)
 
+## Android - 小企鵝輸入法（通過 Rime 插件）
+
+![f2a48e22deb208f3996fce824ffd8380](https://github.com/ksqsf/rime-moran/assets/23358293/3acd41d2-04c5-41f1-8511-0c27b659eab2)
+
 ## iOS - 倉輸入法
 
 → [下載倉輸入法](https://apps.apple.com/cn/app/%E4%BB%93%E8%BE%93%E5%85%A5%E6%B3%95/id6446617683)
