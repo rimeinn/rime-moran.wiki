@@ -1,5 +1,7 @@
 ## Windows - 小狼毫
 
+→ [下載小狼毫](https://rime.im/)
+
 ![20ad7cc82c9b046be5679d02a535c475](https://github.com/ksqsf/rime-moran/assets/23358293/eaaf6a26-3f90-48b1-baf6-01046e7bb62c)
 
 ## macOS - 鼠鬚管
