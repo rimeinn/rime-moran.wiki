@@ -22,6 +22,8 @@
 
 ## Android - 小企鵝輸入法（通過 Rime 插件）
 
+→ [下載小企鵝輸入法](https://fcitx5-android.github.io/)
+
 ![f2a48e22deb208f3996fce824ffd8380](https://github.com/ksqsf/rime-moran/assets/23358293/3acd41d2-04c5-41f1-8511-0c27b659eab2)
 
 ## iOS - 倉輸入法
