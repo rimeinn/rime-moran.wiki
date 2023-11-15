@@ -31,3 +31,9 @@
 → [下載倉輸入法](https://apps.apple.com/cn/app/%E4%BB%93%E8%BE%93%E5%85%A5%E6%B3%95/id6446617683)
 
 ![362D46C601C20E5333DF353748FCEDAC](https://github.com/ksqsf/rime-moran/assets/23358293/9a95f947-1fce-4592-ba39-9544ea3a575b)
+
+## Emacs
+
+→ [emacs-rime](https://github.com/DogLooksGood/emacs-rime)
+
+<img width="634" alt="image" src="https://github.com/ksqsf/rime-moran/assets/23358293/90d7b849-d536-414c-ad6c-a7a9c425a159">
