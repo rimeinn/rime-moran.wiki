@@ -24,7 +24,7 @@
 | openSUSE | Tumbleweed | `librime-lua` |
 | Ubuntu | 24.04 | `librime-plugin-lua`， `librime-plugin-octagram` |
 
-以下 Linux 發行版因爲缺少關鍵組件，只能使用 `moran_sentence` 和 `moran_fixed` 方案：
+以下 Linux 發行版因爲缺少關鍵組件，只能使用 `moran_sentence` 和 `moran_fixed` 方案，除非您手動編譯安裝對應的組件：
 
 | 發行版 | 原因 |
 |--------|-----|
