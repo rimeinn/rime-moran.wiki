@@ -12,7 +12,7 @@
 
 - librime >= 1.8.5
 - [librime-lua](https://github.com/hchunhui/librime-lua) >= 2023 年 8 月版本
-- [librime-octagram](https://github.com/lotem/librime-octagram) （可選）
+- [librime-octagram](https://github.com/lotem/librime-octagram) （可選；建議安裝）
 
 以下 Linux 發行版被認爲是與本品兼容的：
 
