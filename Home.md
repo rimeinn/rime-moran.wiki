@@ -1,3 +1,5 @@
+[→ 遇到安裝問題？請參閱安裝說明](https://github.com/ksqsf/rime-moran/wiki/Installation)
+
 # 一、教程
 
 1. 若您首次接觸自然碼雙拼、輔助碼，請閱讀[教程](https://github.com/ksqsf/rime-moran/wiki/%E6%95%99%E7%A8%8B)。
