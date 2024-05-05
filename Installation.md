@@ -3,7 +3,7 @@
 本品可直接於以下 Rime 發行版上全功能使用：
 
 + macOS: 鼠鬚管 0.18+
-+ Windows: 小狼毫 nightly（目前尚未有足夠新的發佈版）
++ Windows: 小狼毫 nightly（目前尚未有足夠新的發佈版; 目前的0.15版本無法正常使用輔篩方案）
 + Android: 同文 3.2.17 及以上，最新 F-droid 及 GitHub 發佈版
 + Android: 小企鵝輸入法，F5A-Updater 最新版
 + iOS: 倉輸入法，最新商店版
