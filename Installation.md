@@ -4,13 +4,15 @@
 
 + macOS: 鼠鬚管 0.18+
 + Windows: 小狼毫 nightly（目前尚未有足夠新的發佈版）
-+ Android: 同文 3.2.17 及以上
-+ iOS: 倉輸入法
++ Android: 同文 3.2.17 及以上，最新 F-droid 及 GitHub 發佈版
++ Android: 小企鵝輸入法，F5A-Updater 最新版
++ iOS: 倉輸入法，最新商店版
 
-在 Linux 上，您需要確認以下軟件包版本：
+本品可在 Linux 上使用。您需要確認安裝了以下軟件包版本：
 
 - librime >= 1.8.5
-- [librime-lua](https://github.com/hchunhui/librime-lua) 版本至少應比 2023 年 8 月的更新；該軟件包可能具有別的名稱，如 `librime-plugin-lua`。
+- [librime-lua](https://github.com/hchunhui/librime-lua) >= 2023 年 8 月版本
+- [librime-octagram](https://github.com/lotem/librime-octagram) （可選）
 
 以下 Linux 發行版被認爲是與本品兼容的：
 
@@ -18,6 +20,12 @@
 |-------|--------------|-------------|
 | AOSC OS | (n.a.) | |
 | Arch Linux | (n.a.) | |
-| Debian | 13 "trixie" | `librime-plugin-lua` |
+| Debian | 13 "trixie" | `librime-plugin-lua`, `librime-plugin-octagram ` |
 | openSUSE | Tumbleweed | `librime-lua` |
-| Ubuntu | 24.04 | `librime-plugin-lua` |
+| Ubuntu | 24.04 | `librime-plugin-lua`， `librime-plugin-octagram` |
+
+以下 Linux 發行版因爲缺少關鍵組件，只能使用 `moran_sentence` 和 `moran_fixed` 方案：
+
+| 發行版 | 原因 |
+|--------|-----|
+| Fedora | 缺少 `librime-lua` |
