@@ -34,6 +34,7 @@
 
 Fedora 上編譯的參考步驟：
 ```bash
+sudo dnf install ibus-rime  # 或 fcitx-rime 或 fcitx5-rime
 sudo dnf builddep librime
 git clone https://github.com/rime/librime.git --depth=1
 cd librime
