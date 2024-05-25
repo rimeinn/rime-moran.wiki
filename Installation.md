@@ -23,7 +23,8 @@
 | Debian | 13 "trixie" | `librime-plugin-lua`, `librime-plugin-octagram ` |
 | openSUSE | Tumbleweed | `librime-lua` |
 | Ubuntu | 24.04 | `librime-plugin-lua`， `librime-plugin-octagram` |
-| Fedora | >= 40 | `librime-lua` (需 Fedora Copr [pwu/librime](https://copr.fedorainfracloud.org/coprs/pwu/librime/))
+| Fedora | = 40 | `librime-lua` (需 Fedora Copr [pwu/librime](https://copr.fedorainfracloud.org/coprs/pwu/librime/) |
+| Fedora | > 40 | `librime-lua` |
 
 以下 Linux 發行版因爲缺少關鍵組件，只能使用 `moran_sentence` 和 `moran_fixed` 方案。
 
