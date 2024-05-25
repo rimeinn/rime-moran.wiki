@@ -32,7 +32,7 @@
 |--------|-----|
 | Fedora < 40 | 缺少 `librime-lua` |
 
-參考步驟：
+Fedora 上編譯的參考步驟：
 ```bash
 sudo dnf builddep librime
 git clone https://github.com/rime/librime.git --depth=1
