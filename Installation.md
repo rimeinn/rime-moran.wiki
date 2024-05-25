@@ -31,3 +31,15 @@
 | 發行版 | 原因 |
 |--------|-----|
 | Fedora < 40 | 缺少 `librime-lua` |
+
+參考步驟：
+```bash
+sudo dnf builddep librime
+git clone https://github.com/rime/librime.git --depth=1
+cd librime
+./install-plugins.sh hchunhui/librime-lua
+cmake . -Bbuild -DCMAKE_INSTALL_PREFIX=/usr  -DCMAKE_BUILD_TYPE=Release -DBUILD_MERGED_PLUGINS=OFF -DENABLE_EXTERNAL_PLUGINS=ON
+cd build
+make
+sudo make install
+```
