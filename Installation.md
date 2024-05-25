@@ -18,8 +18,8 @@
 
 | 發行版 | 最低兼容的發佈版本 | 需要額外安裝 |
 |-------|--------------|-------------|
-| AOSC OS | (n.a.) | |
-| Arch Linux | (n.a.) | |
+| AOSC OS | (滾動更新) | 無 |
+| Arch Linux | (滾動更新) | 無 |
 | Debian | 13 "trixie" | `librime-plugin-lua`, `librime-plugin-octagram ` |
 | openSUSE | Tumbleweed | `librime-lua` |
 | Ubuntu | 24.04 | `librime-plugin-lua`， `librime-plugin-octagram` |
