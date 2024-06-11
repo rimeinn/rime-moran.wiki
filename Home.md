@@ -7,9 +7,11 @@
 
 # 二、說明書
 
-說明書尚未動筆，目前請參閱下方大綱，自行嘗試其中提到的功能：
+→ [移步在 GitBook 上維護的詳細說明書](https://rime-moran.gitbook.io/)
 
-<img width="844" alt="image" src="https://github.com/ksqsf/rime-moran/assets/23358293/752d77f0-979f-42b6-9066-2d579d3b9f23">
+<!-- 說明書尚未動筆，目前請參閱下方大綱，自行嘗試其中提到的功能：
+
+ <img width="844" alt="image" src="https://github.com/ksqsf/rime-moran/assets/23358293/752d77f0-979f-42b6-9066-2d579d3b9f23"> -->
 
 # 三、項目介紹
 
