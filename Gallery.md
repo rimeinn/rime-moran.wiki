@@ -8,6 +8,12 @@
 
 ![20ad7cc82c9b046be5679d02a535c475](https://github.com/ksqsf/rime-moran/assets/23358293/eaaf6a26-3f90-48b1-baf6-01046e7bb62c)
 
+## macOS - 小企鵝 (Fcitx5-macos)
+
+→ [下載小企鵝](https://fcitx-contrib.github.io/)
+
+<img width="480" alt="image" src="https://github.com/user-attachments/assets/e1932560-ff2c-405f-b052-967b562407ec">
+
 ## macOS - 鼠鬚管
 
 → [下載鼠鬚管](https://rime.im/)
