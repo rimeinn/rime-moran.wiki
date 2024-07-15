@@ -8,9 +8,9 @@
 
 ![20ad7cc82c9b046be5679d02a535c475](https://github.com/ksqsf/rime-moran/assets/23358293/eaaf6a26-3f90-48b1-baf6-01046e7bb62c)
 
-## macOS - 小企鵝 (Fcitx5-macos)
+## macOS - 小企鵝輸入法 (fcitx5-macos，通過 Rime 插件)
 
-→ [下載小企鵝](https://fcitx-contrib.github.io/)
+→ [下載小企鵝輸入法](https://fcitx-contrib.github.io/)
 
 <img width="480" alt="image" src="https://github.com/user-attachments/assets/e1932560-ff2c-405f-b052-967b562407ec">
 
@@ -26,7 +26,7 @@
 
 ![b19c89b5f9816c7b34e73c4053f9e3ed](https://github.com/ksqsf/rime-moran/assets/23358293/ebbb67b5-5b99-479c-9d32-236901275eab)
 
-## Android - 小企鵝輸入法（通過 Rime 插件）
+## Android - 小企鵝輸入法（fcitx5-android，通過 Rime 插件）
 
 → [下載小企鵝輸入法](https://fcitx5-android.github.io/)
 
