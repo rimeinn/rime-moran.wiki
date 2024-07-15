@@ -12,7 +12,7 @@
 
 → [下載小企鵝輸入法](https://fcitx-contrib.github.io/)
 
-<img width="480" alt="image" src="https://github.com/user-attachments/assets/e1932560-ff2c-405f-b052-967b562407ec">
+<img width="478" alt="image" src="https://github.com/user-attachments/assets/9ab4d5f5-e337-4aaa-b81a-02a1a9e71ef2">
 
 ## macOS - 鼠鬚管
 
