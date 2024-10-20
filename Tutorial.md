@@ -45,6 +45,8 @@ For any given character, you know its shuangpin (denoted YY), and its auxiliary 
 
 You may notice when typing Y, YY, YYX, that some candidates are marked ⚡. These candidates are 'fixed', and their code is called 'quick code'. You should learn them as you use Moran. Such fixed candidates remove a large part of uncertainty from a sentence-making IME and can drastically improve your typing speed.
 
+(Beware: in the default installation a special feature called "ijrq" is enabled. ijrq, or 出簡讓全, literally means "if a candidate has a quick code the full code is given away". That is, if a candidate has a quick code, it will be delayed when its full code is typed. For example, 思 has a quick code "six", but typing "sixto" 思 won't be the first candidate. You can disable it, of course, but you probably want to keep it enabled anyway because you need less selections.)
+
 # What's more?
 
 This is only a very brief introduction. There are hundreds of features in Moran. You're welcome to read the [full manual](https://rime-moran.gitbook.io/book) (in Chinese).
