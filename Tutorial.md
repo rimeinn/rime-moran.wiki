@@ -24,7 +24,7 @@ The _auxiliarty code_ is also referred to as _shape code_. It describes the shap
 
 The rules of determining the _auxiliary code_ of any character is simple enough:
 
-1. Find the radical (A), remove it from the character, and find the remaining largest character (B).
+1. Find the [radical](https://en.wikipedia.org/wiki/Chinese_character_radicals) (A), remove it from the character, and find the remaining largest character (B).
 2. Combine the initials of shuangpins of A and B.
 
 Examples:
