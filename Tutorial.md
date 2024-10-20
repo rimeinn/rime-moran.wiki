@@ -47,6 +47,6 @@ You may notice when typing Y, YY, YYX, that some candidates are marked ⚡. Thes
 
 (Beware: in the default installation a special feature called "ijrq" is enabled. ijrq, or 出簡讓全, literally means "candidates have quick code, and the full code is given away". That is, if a candidate has a quick code, it will be delayed when its full code is typed. For example, 思 has a quick code "six", but typing "sixto" 思 won't be the first candidate. You can disable it, of course, but you probably want to keep it enabled anyway because there'll be less selections.)
 
-# What's more?
+# OK, I'm convinced. What's next?
 
 This is only a very brief introduction. There are hundreds of features in Moran. You're welcome to read the [full manual](https://rime-moran.gitbook.io/book) (in Chinese).
