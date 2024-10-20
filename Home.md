@@ -5,6 +5,8 @@
 1. 若您首次接觸自然碼雙拼、輔助碼，請閱讀[教程](https://github.com/ksqsf/rime-moran/wiki/%E6%95%99%E7%A8%8B)。
 2. 若您已掌握自然碼雙拼和/或輔助碼，可按需跳過[教程](https://github.com/ksqsf/rime-moran/wiki/%E6%95%99%E7%A8%8B)中的第一和/或第二節。
 
+(There's an English [Tutorial](https://github.com/ksqsf/rime-moran/wiki/Tutorial) to clear confusion from inaccurate mechanical translation.)
+
 # 二、說明書
 
 ## → [移步在 GitBook 上維護的詳細說明書](https://rime-moran.gitbook.io/) ←
