@@ -9,7 +9,7 @@
 
 # 二、說明書
 
-## → [移步在 GitBook 上維護的詳細說明書](https://rime-moran.gitbook.io/) ←
+## → [移步詳細說明書](https://zrmfans.cn/) ←
 
 <!-- 說明書尚未動筆，目前請參閱下方大綱，自行嘗試其中提到的功能：
 
