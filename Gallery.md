@@ -43,3 +43,28 @@
 → [emacs-rime](https://github.com/DogLooksGood/emacs-rime)
 
 <img width="634" alt="image" src="https://github.com/ksqsf/rime-moran/assets/23358293/90d7b849-d536-414c-ad6c-a7a9c425a159">
+
+emacs-rime 參考配置：
+
+```lisp
+(use-package rime
+  :defer t
+  :custom
+  (default-input-method "rime")
+  :init
+  (defun rime-menu ()
+    (interactive)
+    (let ((last-input-event (aref (kbd "C-`") 0)))
+      (rime-send-keybinding)))
+  (defun rime-moran-trad ()
+    (interactive)
+    (rime-lib-set-option "simplification" nil))
+  (defun rime-moran-simp ()
+    (interactive)
+    (rime-lib-set-option "simplification" t))
+
+  ;; 這些按鍵在 rime 輸入法活躍時會透傳給 rime，而不被 emacs 捕獲
+  (setq rime-translate-keybindings
+        '("C-f" "C-b" "C-n" "C-p" "<left>" "<right>" "<up>" "<down>" "<prior>" "<next>" "<delete>"
+          "C-`" "C-s" "C-k" "C-q" "C-k" "C-i")))
+```
