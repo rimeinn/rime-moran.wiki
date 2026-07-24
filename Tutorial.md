@@ -49,4 +49,4 @@ You may notice when typing Y, YY, YYX, that some candidates are marked ⚡. Thes
 
 # OK, I'm convinced. What's next?
 
-This is only a very brief introduction. There are hundreds of features in Moran. You're welcome to read the [full manual](https://zrmfans.cn/) (in Chinese).
+This is only a very brief introduction. There are hundreds of features in Moran. You're welcome to read the [full manual](https://moran.rimeinn.org/) (in Chinese).
